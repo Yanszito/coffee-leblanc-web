@@ -1,0 +1,16 @@
+{
+  "name": "Coffee LeBlanc Web",
+  "short_name": "LeBlanc",
+  "description": "Open-source Local-First Personal OS: Calling Card, Deadline, and Hideout.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0e10",
+  "theme_color": "#7be0b5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
